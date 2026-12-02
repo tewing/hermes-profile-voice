@@ -10,6 +10,7 @@ agent:
 platform_toolsets:
   api_server:
     - ask_profile
+    - file
     - memory
     - todo
     - web
